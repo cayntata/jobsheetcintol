@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Waktu pembuatan: 23 Feb 2026 pada 03.06
+-- Waktu pembuatan: 23 Feb 2026 pada 03.49
 -- Versi server: 8.0.30
 -- Versi PHP: 8.1.10
 
@@ -41,6 +41,7 @@ CREATE TABLE `barang` (
 
 INSERT INTO `barang` (`kode_brg`, `nama_brg`, `merk`, `harga`, `jumlah`) VALUES
 ('000001', 'roswanto', 'cintod', 98000, 23),
+('056', 'laptop', 'hp', 2, 23),
 ('4093', 'Pensil', '3b', 3000, 11);
 
 -- --------------------------------------------------------
